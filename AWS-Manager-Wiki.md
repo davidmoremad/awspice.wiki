@@ -1,5 +1,3 @@
-# AWS-Manager Wiki
-
 ## About AwsManager
 
 AWSManager is a wrapper tool of Boto3 library to list inventory of your AWS infrastructure
