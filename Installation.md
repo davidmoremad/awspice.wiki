@@ -1,3 +1,10 @@
+### [[Home]] > [[Installation]]
+
+
+***
+
+### How to install?
+
 AwsManager is not integrated with Pypi yet but it will.
 Until then there are three ways to install this package:
 
