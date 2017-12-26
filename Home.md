@@ -20,6 +20,6 @@ The objective of the wrapper is to abstract the use of AWS, being able to dig th
 
 #### [[1. Installation]]
 #### [[2. Authorization]]
-#### [[3. Services]]
+#### [[3. ServiceManager]]
 #### [[4. Generic functions]]
 #### [[9. Troubleshooting]]
