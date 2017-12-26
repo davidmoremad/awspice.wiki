@@ -18,8 +18,8 @@ The objective of the wrapper is to abstract the use of AWS, being able to dig th
 
 ### Table of contents
 
-1. [[Installation]]
-1. [[Authorization]]
-1. [[Services]]
-1. [[Generic functions]]
-1. [[Troubleshooting]]
+#### [[1. Installation]]
+#### [[2. Authorization]]
+#### [[3. Services]]
+#### [[4. Generic functions]]
+#### [[9. Troubleshooting]]
